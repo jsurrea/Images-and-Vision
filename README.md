@@ -135,8 +135,3 @@ Solutions and notes in this repository were produced as **coursework for ISIS-48
 ## License
 
 This project is released under the [MIT License](LICENSE).
-
-## Related links
-
-- **Course repository:** [juanyepesp/ISIS-4825_202610_IMAGENES_Y_VISION](https://github.com/juanyepesp/ISIS-4825_202610_IMAGENES_Y_VISION)
-- **Universidad de los Andes — MINE program:** [Plan de estudios](https://sistemas.uniandes.edu.co/es/mineacademico/plan-estudios/enfasis-profundizacion)
